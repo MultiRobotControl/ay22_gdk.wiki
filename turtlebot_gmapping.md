@@ -48,7 +48,7 @@ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 
 ## Make the map
 
-* Using the keyboard teleoperation - drive the robot around the simulated environment, as illustrated in this video
+* Using the keyboard teleoperation - drive the robot around the simulated environment, as illustrated in [this video](https://vimeo.com/652114964).
 * Then save the map as an image file and an associated yaml parameter file with the command: `rosrun map_server map_saver -f ~/map`
 
 
