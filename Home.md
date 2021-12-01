@@ -1,6 +1,6 @@
 # GPS Denied KSS: ME4823 Class Project
 
-This repository supports the class project for AY22_Q1 as described on the [ME4823 course wiki])(https://wiki.nps.edu/pages/viewpage.action?pageId=1206797716).  The purpose of the github wiki is to document the capabilities developed as part of the class project.
+This repository supports the class project for AY22_Q1 as described on the [ME4823 course wiki](https://wiki.nps.edu/pages/viewpage.action?pageId=1206797716).  The purpose of the github wiki is to document the capabilities developed as part of the class project.
 
 ## Tutorials
 
