@@ -31,6 +31,8 @@ export TURTLEBOT3_MODEL=burger
 roslaunch turtlebot3_gazebo turtlebot3_world.launch
 ```
 
+[[images/turtlebot_gazebo.png]]
+
 ### Keyboard teleoperation
 
 ```
