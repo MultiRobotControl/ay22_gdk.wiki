@@ -46,6 +46,9 @@ export TURTLEBOT3_MODEL=burger
 roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 ```
 
+
+
+
 ## Make the map
 
 * Using the keyboard teleoperation - drive the robot around the simulated environment, as illustrated in [this video](https://vimeo.com/652114964).
