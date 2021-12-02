@@ -48,8 +48,12 @@ export TURTLEBOT3_MODEL=burger
 roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 ```
 
+[[images/turtlebot_rviz.png]]
 
 
+[[images/turtlebot_graph.png]]
+
+[[images/turtlebot_tf_tree.png]]
 
 ## Make the map
 
