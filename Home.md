@@ -7,5 +7,7 @@ This repository supports the class project for AY22_Q1 as described on the [ME48
 * Working example of lidar navigation
     * [Turtlebot3 gmapping in cloudsim](turtlebot_gmapping)
 
+* Toward lidar-based navigation
+    * [Navigation tf setup](navigation_tf_prep)
 
 
