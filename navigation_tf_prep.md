@@ -14,6 +14,25 @@ To get the gmapping to work, we need to have a tf transform for the "odom" infor
 
 Because the P3D Gazebo plugin is publishing the odometry as a ROS message, we will use the [message_to_tf](http://wiki.ros.org/message_to_tf) node from the [hector_localization](http://wiki.ros.org/hector_localization?distro=noetic) package to create the tf transforms for the same odometry information.
 
+### Setup
+
+* Update your `mrc_examples` repository.  The name of of the base frame for the P3D navigation has changed from `map` to `world`.  This avoids a conflict with gmapping, which (we think) will generate a transform from `map`.  Unfortunately, for the P3D plugin, the frame name must be either `map` or `world` - we can't make it `odom`.
+* Clone the [hector_localization](https://github.com/tu-darmstadt-ros-pkg/hector_localization) package into your catkin workspace.
+
+Then build and re-source the setup.bash file.
+
+### Demonstration
+
+1. Run the simulation: `roslaunch mrc_examples marina_1x.launch`
+2. Launch a message_to_tf node: `roslaunch ay22_gdk odom_to_tf.launch`
+3. View the tf tree: `roslaunch rqt_tf_tree rqt_tf_tree` which should look like...
+
+[[images/tf_tree_after.png]] 
+
+
+
+
+
 
 
 ## Odometry ROS Publisher - from P3D plugin
