@@ -1,6 +1,6 @@
-= Setting up tf for navigation/mapping
+# Setting up tf for navigation/mapping
 
-== The Problem 
+## The Problem 
 
 The navigation stack uses tf to determine the robot's location in the world and relate sensor data to a static map - [Publishing Odomatry Information Over ROS](http://wiki.ros.org/navigation/Tutorials/RobotSetup/Odom).  Similarly the Required tf Transforms for the [gmapping](http://wiki.ros.org/gmapping?distro=noetic) application require a tranform from the base_link -> odom.
 
@@ -10,11 +10,13 @@ The current example `roslaunch mrc_examples marina_1x.launch` only has the follo
 
 To get the gmapping to work, we need to have a tf transform for the "odom" information.
 
-== Approach
+## Solution
 
 Because the P3D Gazebo plugin is publishing the odometry as a ROS message, we will use the [message_to_tf](http://wiki.ros.org/message_to_tf) node from the [hector_localization](http://wiki.ros.org/hector_localization?distro=noetic) package to create the tf transforms for the same odometry information.
 
-== Odometry ROS Publisher - from P3D plugin
+
+
+## Odometry ROS Publisher - from P3D plugin
 
 The odometry information is published on the topic `cora1/cora/sensors/p3d`, e.g.,
 
