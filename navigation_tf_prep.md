@@ -25,7 +25,7 @@ Then build and re-source the setup.bash file.
 
 1. Run the simulation: `roslaunch mrc_examples marina_1x.launch`
 2. Launch a message_to_tf node: `roslaunch ay22_gdk odom_to_tf.launch`
-3. View the tf tree: `roslaunch rqt_tf_tree rqt_tf_tree` which should look like...
+3. View the tf tree: `rosrun rqt_tf_tree rqt_tf_tree` which should look like...
 
 [[images/tf_tree_after.png]] 
 
