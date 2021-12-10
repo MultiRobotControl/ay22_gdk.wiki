@@ -2,10 +2,10 @@
 ## The following steps are as far as we've gotten on map creation
 
 ### Install Ubuntu packages
-`sudo apt update && sudo apt install -y \
+<sudo apt update && sudo apt install -y \
     ros-noetic-turtlebot3 \
     ros-noetic-gmapping \
-    ros-noetic-pointcloud-to-laserscan`
+    ros-noetic-pointcloud-to-laserscan>
 
 ### The following steps use multiple terminal windows:
 Using the config and launch files from kd/feature/map_creation_issue9
