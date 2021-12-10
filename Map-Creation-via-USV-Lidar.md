@@ -12,7 +12,7 @@ Using the config and launch files from kd/feature/map_creation_issue9
 
 ### This is the rqt_tf_tree obtained
 Using `rosrun rqt_tf_tree rqt_tf_tree`
-![My rqt_tf_tree](https://github.com/MultiRobotControl/ay22_gdk/images/rqt_tree.png)
+![](https://github.com/MultiRobotControl/ay22_gdk/blob/kd/feature/map_creation_issue9/images/rqt_tree.png)
 ### This is the rqt_graph obtained
 Using `rosrun rqt_graph rqt_graph`
 
