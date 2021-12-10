@@ -1,6 +1,12 @@
 # Page created to track steps of getting lidar to map harbor
 ## The following steps are as far as we've gotten on map creation
 
+### Install Ubuntu packages
+`sudo apt update && sudo apt install -y \
+    ros-noetic-turtlebot3 \
+    ros-noetic-gmapping \
+    ros-noetic-pointcloud-to-laserscan`
+
 ### The following steps use multiple terminal windows:
 Using the config and launch files from kd/feature/map_creation_issue9
 1. Run the simulation: `roslaunch mrc_examples marina_1x.launch`
@@ -25,3 +31,8 @@ It appears that it's only getting periodic updates and it's only following the U
 
 ![](https://github.com/MultiRobotControl/ay22_gdk/blob/kd/feature/map_creation_issue9/images/cora_rvis.png)
 ![](https://github.com/MultiRobotControl/ay22_gdk/blob/kd/feature/map_creation_issue9/images/cora_gazebo.png)
+
+### Other ideas to get further:
+1. Make static map in rviz so it's not spinning around the boat.
+2. Investigate Map Type further: nav_msgs/OccupancyGrid 
+3. Play with settings in cora1.rviz
