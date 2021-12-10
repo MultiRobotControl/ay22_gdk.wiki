@@ -12,10 +12,16 @@ Using the config and launch files from kd/feature/map_creation_issue9
 
 ### This is the rqt_tf_tree obtained
 Using `rosrun rqt_tf_tree rqt_tf_tree`
+
 ![](https://github.com/MultiRobotControl/ay22_gdk/blob/kd/feature/map_creation_issue9/images/rqt_tree.png)
+
 ### This is the rqt_graph obtained
 Using `rosrun rqt_graph rqt_graph`
 
+![](https://github.com/MultiRobotControl/ay22_gdk/blob/kd/feature/map_creation_issue9/images/rosgraph.png)
+
 ### This is an image of rviz mapping
 It appears that it's only getting periodic updates and it's only following the USV and not actually mapping the environment. 
- 
+
+![](https://github.com/MultiRobotControl/ay22_gdk/blob/kd/feature/map_creation_issue9/images/cora_rvis.png)
+![](https://github.com/MultiRobotControl/ay22_gdk/blob/kd/feature/map_creation_issue9/images/cora_gazebo.png)
