@@ -29,8 +29,17 @@ Then build and re-source the setup.bash file.
 
 [[images/tf_tree_after.png]] 
 
+### Installing other Packages Required
 
+1. In order for the code to work, other packages like `pointcloud_to_laserscan` is needed. 
 
+```
+sudo apt update
+sudo apt install ros-noetic-pointcloud-to-laserscan
+```
 
-
-
+After the install, run:
+```
+rospack list | grep point cloud
+```
+to ensure that the package is installed.
